@@ -8,7 +8,7 @@
 
 - AWS security best practices (for example, the principle of least privilege)
 
-The AWS shared responsibility model
+- The AWS shared responsibility model
 
 # Design secure workloads and applications
 
