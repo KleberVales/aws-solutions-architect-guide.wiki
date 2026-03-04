@@ -12,4 +12,24 @@
 
 # Design secure workloads and applications
 
+- Application configuration and credentials security
+
+- AWS service endpoints
+
+- Control ports, protocols, and network traffic on AWS
+
+- Secure application access
+
+- Security services with appropriate use cases (for example, AWS Cognito, AWS GuardDuty, AWS Macie)
+
+- Threat vectors external to AWS (for example, DDoS, SQL injection)
+
 # Determine appropriate data security controls
+
+- Data access and governance
+
+- Data recovery
+
+- Data retention and classification
+
+- Encryption and appropriate key management
