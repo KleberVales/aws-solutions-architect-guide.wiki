@@ -62,8 +62,8 @@ It is the set of processes, policies, and tools that ensure data is used correct
     - Example: lifecycle policies in S3 for moving data to Glacier.
 
 
-- Data recovery
+### Data recovery
 
-- Data retention and classification
+### Data retention and classification
 
-- Encryption and appropriate key management
+### Encryption and appropriate key management
