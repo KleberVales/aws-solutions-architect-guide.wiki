@@ -2,6 +2,23 @@
 
 ### Access controls and management across multiple accounts
 
+<p align="justify">This topic discusses how to design and manage secure access when an organization uses multiple AWS accounts. This is a common scenario in companies that adopt a multi-account strategy to separate workloads, environments (dev, test, prod), or business units.<p/>
+
+**📌 Why use multiple accounts?**
+
+- Workload isolation → each application or team has its own account.
+- Enhanced security → failures in one account do not compromise others.
+- Governance and compliance → facilitates the application of different policies per business unit.
+- Cost control → each account has separate billing, but can be consolidated.
+
+**🛠️ How to control access across multiple accounts**
+
+- AWS Organizations
+    - Creating a hierarchical account structure.
+    - Applying Service Control Policies (SCPs) to limit permissions across all accounts.
+
+
+
 ### AWS federated access and identity services (for example, IAM, AWS IAM Identity Center)
 
 ### AWS global infrastructure (for example, Availability Zones, AWS Regions)
