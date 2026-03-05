@@ -93,6 +93,31 @@ This topic is essential for understanding how to design secure access to AWS res
 
 ### AWS security best practices (for example, the principle of least privilege)
 
+This topic covers best practices for designing secure access to AWS resources, ensuring that users and applications have only the permissions necessary to perform their functions—nothing more.
+
+**📌 Main concepts**
+
+- Principle of Least Privilege
+    - Each user, application, or service should have only the strictly necessary permissions.
+    - This prevents unauthorized access and reduces the impact in case of compromised credentials.
+    - Example: an application that only needs to read objects in an S3 bucket should not have permission to delete or create objects.
+- Protecting the root user
+    - The AWS account root user should only be used for critical tasks (e.g., initial setup).
+    - Always enable MFA (Multi-Factor Authentication).
+    - Create IAM users for daily operations.
+- Credential Management
+    - Never embed access keys in code.
+    - Use AWS Secrets Manager or SSM Parameter Store to store credentials.
+    - Rotate keys and passwords regularly.
+- Well-defined IAM policies
+    - Use roles instead of users with persistent credentials.
+    - Apply granular (JSON) policies that define specific actions and resources.
+    - Avoid broad permissions such as "Action": "*" or "Resource": "*".
+- Monitoring and Auditing
+    - Enable AWS CloudTrail to log all API calls.
+    - Use AWS Config to verify compliance with best practices.
+    - Integrate with Amazon GuardDuty to detect suspicious access.
+
 ### The AWS shared responsibility model
 
 # Design secure workloads and applications
