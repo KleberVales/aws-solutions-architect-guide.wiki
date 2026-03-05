@@ -120,6 +120,30 @@ This topic covers best practices for designing secure access to AWS resources, e
 
 ### The AWS shared responsibility model
 
+This topic is crucial for understanding who is responsible for each aspect of security in the AWS cloud. It clearly defines the division of responsibilities between AWS (the cloud provider) and the customer (user/company).
+
+**📌 Concept**
+
+The Shared Responsibility Model establishes that:
+
+- AWS is responsible for cloud security → physical infrastructure, hardware, network, data centers, basic services.
+- The client is responsible for security in the cloud → access configuration, encryption, data management, user and application policies.
+
+**🔐 AWS (Security of the Cloud) Responsibilities**
+
+- Physical protection of data centers.
+- Network and hardware infrastructure.
+- Virtualization services and hypervisors.
+- Availability and resilience of the global infrastructure.
+
+**🔑 Client Responsibilities (Security in the Cloud)**
+
+- Identity and Access Management (IAM) → users, roles, policies, MFA.
+- Network configuration → security groups, NACLs, VPC design.
+- Data protection → encryption at rest and in transit, backup and recovery.
+- Governance and compliance → data retention, classification, regulatory compliance (LGPD, GDPR, HIPAA).
+- Monitoring and auditing → CloudTrail, Config, GuardDuty.
+
 # Design secure workloads and applications
 
 ### Application configuration and credentials security
