@@ -30,6 +30,13 @@
 
 **🔑 Data Access**
 
+This refers to who can access the data, how, and under what conditions.\
+In AWS, this involves:
+
+- Identity and Access Control (IAM)
+    - Define users, groups, and roles.
+    - Apply access policies based on the principle of least privilege.
+
 - Data recovery
 
 - Data retention and classification
