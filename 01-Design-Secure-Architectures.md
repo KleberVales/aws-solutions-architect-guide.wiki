@@ -176,6 +176,36 @@ This topic discusses how to design secure workloads and applications, ensuring t
 
 ### AWS service endpoints
 
+This topic discusses how applications and workloads securely and efficiently connect to AWS services, using endpoints to control traffic and reduce public exposure.
+
+**📌 Concept**
+
+An AWS service endpoint is the entry point to access an AWS service.
+
+There are different types of endpoints that influence security, latency, and costs:
+
+- Public Endpoints
+    - Access via public internet.
+    - Example: accessing Amazon S3 directly through the public endpoint.
+    - Must be protected with TLS/SSL and restrictive access policies.
+- VPC Endpoints
+    - Permitem acesso privado a serviços AWS sem passar pela internet.
+    - Dois tipos principais:
+         - Gateway Endpoints → used for S3 and DynamoDB.
+         - Interface Endpoints (PrivateLink) → used for other services (e.g., SNS, SQS, Secrets Manager).
+     - They improve safety and reduce exposure.
+- Regional vs. Global Endpoints
+     - Some services have regional endpoints (e.g., S3 in us-east-1).
+     - Others have global endpoints (e.g., IAM).
+     - Choosing correctly ensures compliance and lower latency.
+
+**🔐 Relationship with Security**
+
+- Traffic control → using VPC Endpoints prevents data from traveling over the internet.
+- Compliance → choosing regional endpoints ensures that data does not leave the region required by regulations (e.g., LGPD, GDPR).
+- Resilience → regional endpoints allow failover between regions.
+- Least privilege → applying IAM and resource policies to limit who can access endpoints.
+
 ### Control ports, protocols, and network traffic on AWS
 
 ### Secure application access
