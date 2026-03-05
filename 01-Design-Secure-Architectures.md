@@ -32,6 +32,35 @@
 
 ### AWS federated access and identity services (for example, IAM, AWS IAM Identity Center)
 
+<p align="justify">This topic discusses how to design secure and centralized access to AWS resources, especially in enterprise environments with multiple accounts and users.<p/>
+
+**📌 Concept**
+
+Federated Access: This means allowing users to authenticate using external credentials (e.g., Active Directory, Google Workspace, Okta) and receive permissions in AWS without needing to create individual IAM accounts.
+
+Identity Services: These are the AWS mechanisms for managing identities, authentication, and authorization.
+
+**🛠️ Main Services**
+
+- AWS IAM (Identity and Access Management)
+    - Creation of users, groups, and roles.
+    - Definition of access policies (JSON).
+    - Control of permissions based on the principle of least privilege.
+- AWS IAM Identity Center (formerly AWS SSO)
+    - Centralized authentication for multiple AWS accounts.
+    - Integration with corporate directories (AD, SAML, OIDC).
+    - Enables single sign-on (SSL) for AWS applications and accounts.
+- AWS STS (Security Token Service)
+    - Generation of temporary credentials for federated access.
+    - Support for role switching and cross-account access.
+
+**📌 Benefits of Federation**
+
+- Centralization → users use their corporate credentials.
+- Scalability → no need to create thousands of IAM users.
+- Security → temporary credentials reduce the risk of data leaks.
+- Governance → easy to apply consistent access policies across multiple accounts.
+
 ### AWS global infrastructure (for example, Availability Zones, AWS Regions)
 
 ### AWS security best practices (for example, the principle of least privilege)
