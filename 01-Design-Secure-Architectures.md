@@ -64,6 +64,38 @@ It is the set of processes, policies, and tools that ensure data is used correct
 
 ### Data recovery
 
+**📌 What does Data Recovery mean?**
+
+It is the ability to restore data and systems after events such as:
+
+- Hardware or software failures
+- Accidental data deletion
+- File corruption
+- Natural disasters or regional disruptions
+- Malicious attacks (ransomware, DDoS, etc.)
+
+**🛠️ Data Recovery Strategies on AWS**
+
+- Automated Backups
+    - Amazon RDS: Automatic backups and manual snapshots.
+    - Amazon EBS: Volume snapshots for fast recovery.
+    - Amazon DynamoDB: Continuous and on-demand backups.
+- Data Replication
+    - S3 Cross-Region Replication (CRR): Replicate objects between regions for high availability.
+    - Aurora Global Database: Replication across multiple regions.
+    - Amazon Redshift: Snapshots replicated in different regions.
+- Disaster Recovery (DR) Strategies
+    - Backup & Restore: Maintain backups and restore when necessary.
+    - Pilot Light: Maintain a minimal version of the system ready for scaling.
+    - Warm Standby: Maintain a reduced version of the environment running, ready to take over.
+    - Multi-Site Active/Active: Active environments in multiple regions for immediate failover.
+- Data lifecycle management
+    - Lifecycle policies in S3 for archiving in Glacier.
+    - Definition of secure data retention and disposal.
+
+
+
+
 ### Data retention and classification
 
 ### Encryption and appropriate key management
