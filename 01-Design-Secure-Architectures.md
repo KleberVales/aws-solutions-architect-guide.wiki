@@ -16,8 +16,19 @@
 - AWS Organizations
     - Creating a hierarchical account structure.
     - Applying Service Control Policies (SCPs) to limit permissions across all accounts.
-
-
+- AWS Control Tower
+    - Automation of multiple account creation and governance.
+    - Application of security and compliance guardrails.
+- IAM Roles and Cross-Account Access
+    - Using AWS Security Token Service (STS) to allow users to assume roles in other accounts.
+    - Role switching strategy for temporary and secure access.
+- Federated Access (SSO)
+    - Integration with corporate directories (Active Directory, SAML, OIDC).
+    - Use of AWS IAM Identity Center (SSO) for centralized authentication across multiple accounts.
+- Security Best Practices
+    - Apply MFA to root and administrative users.
+    - Follow the principle of least privilege in all policies.
+    - Monitor access with CloudTrail and AWS Config.
 
 ### AWS federated access and identity services (for example, IAM, AWS IAM Identity Center)
 
