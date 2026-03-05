@@ -69,17 +69,17 @@ Identity Services: These are the AWS mechanisms for managing identities, authent
 
 # Design secure workloads and applications
 
-- Application configuration and credentials security
+### Application configuration and credentials security
 
-- AWS service endpoints
+### AWS service endpoints
 
-- Control ports, protocols, and network traffic on AWS
+### Control ports, protocols, and network traffic on AWS
 
-- Secure application access
+### Secure application access
 
-- Security services with appropriate use cases (for example, AWS Cognito, AWS GuardDuty, AWS Macie)
+### Security services with appropriate use cases (for example, AWS Cognito, AWS GuardDuty, AWS Macie)
 
-- Threat vectors external to AWS (for example, DDoS, SQL injection)
+### Threat vectors external to AWS (for example, DDoS, SQL injection)
 
 # Determine appropriate data security controls
 
