@@ -148,6 +148,32 @@ The Shared Responsibility Model establishes that:
 
 ### Application configuration and credentials security
 
+This topic discusses how to design secure workloads and applications, ensuring that sensitive settings and credentials are protected against unauthorized access or leaks.
+
+**📌 Concept**
+
+- Application Configuration Security → protecting application configuration parameters (e.g., connection strings, endpoints, environment variables).
+- Credentials Security → protecting credentials such as API keys, passwords, access tokens, and certificates.
+
+**🛠️ AWS Best Practices**
+
+- Credential Management
+    - Never store access keys in code or repositories.
+    - Use AWS Secrets Manager or SSM Parameter Store to store encrypted credentials.
+    - Configure automatic password and key rotation.
+- IAM Roles instead of static credentials
+    - Applications running on EC2, Lambda, or ECS should use IAM Roles to obtain temporary permissions.
+    - This avoids the use of static credentials and reduces the risk of data leaks.
+- Encryption and protection of sensitive data
+    - Use AWS KMS to encrypt secrets and settings.
+    - Apply TLS/SSL to protect data in transit.
+- Access segregation
+    - Define who can read and who can manage credentials.
+    - Apply the principle of least privilege in IAM policies.
+- Monitoring and Auditing
+    - Use CloudTrail to log access credentials and settings.
+    - Integrate with GuardDuty to detect suspicious credential usage.
+
 ### AWS service endpoints
 
 ### Control ports, protocols, and network traffic on AWS
