@@ -63,6 +63,34 @@ Identity Services: These are the AWS mechanisms for managing identities, authent
 
 ### AWS global infrastructure (for example, Availability Zones, AWS Regions)
 
+This topic is essential for understanding how to design secure access to AWS resources, taking into account the overall cloud architecture.
+
+**📌 Key Concepts**
+
+- AWS Regions
+    - Sets of data centers located in different parts of the world.
+    - Each region is independent in terms of resources and services.
+    - Region choice impacts latency, regulatory compliance, and cost.
+- Availability Zones (AZs)
+    - Subdivisions within a region, composed of physically separate data centers.
+    - Each AZ has independent power, network, and connectivity.
+    - Designing applications across multiple AZs increases resilience and high availability.
+
+**🔐 Relationship with security and access**
+
+- Isolation and segmentation
+    - Use multiple accounts and multiple regions to separate sensitive workloads.
+    - Ensure that regulated data remains in specific regions (e.g., LGPD requires data to be stored in Brazil).
+- Resilience and redundancy
+    - Replicating data across AZs for fault tolerance.
+    - Using multi-region architectures for disaster recovery.
+- Regional Access Control
+    - Apply IAM and resource policies that restrict access to resources in specific regions.
+    - Example: Allow users to access only S3 buckets in a specific region.
+- Compliance and Governance
+    - Choose regions that meet legal requirements (e.g., GDPR in Europe).
+    - Use AWS Organizations + SCPs to enforce service usage restrictions in specific regions.
+
 ### AWS security best practices (for example, the principle of least privilege)
 
 ### The AWS shared responsibility model
