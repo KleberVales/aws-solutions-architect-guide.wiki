@@ -127,3 +127,39 @@ On AWS, this can be done with:
 
 
 ### Encryption and appropriate key management
+
+**📌 What is Encryption?**
+
+Encryption is the process of transforming data into a format that is unreadable to anyone who does not have the correct key.
+
+In AWS, there are two main scenarios:
+
+- Data at Rest
+    - Encryption of EBS volumes, S3 buckets, RDS databases, DynamoDB tables.
+    - Services such as AWS KMS (Key Management Service) and S3 Server-Side Encryption (SSE) are used to protect stored data.
+- Data in Transit
+    - Data protection while traveling across the network.
+    - Use of TLS/SSL with AWS Certificate Manager (ACM) for web applications.
+    - VPNs and secure connections (Direct Connect with MACsec).
+
+**📌 What is Key Management?**
+
+Key Management is the set of practices for creating, storing, controlling, and rotating encryption keys.
+
+In AWS, this involves:
+
+- AWS KMS (Key Management Service)
+    - Creation and management of Customer Managed Keys (CMKs).
+    - Access control to keys via IAM Policies.
+    - Key usage auditing with CloudTrail.
+- Key Rotation
+    - Configure automatic KMS key rotation.
+    - Renew SSL/TLS certificates in ACM to maintain connection security.
+- Access segregation
+    - Define who can use a key and who can administer the key.
+    - Apply the principle of least privilege.
+
+
+
+
+
