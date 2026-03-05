@@ -39,6 +39,9 @@ In AWS, this involves:
 - Authentication and authorization
     - Use of MFA (Multi-Factor Authentication).
     - Integration with corporate directories (e.g., AWS SSO, Active Directory).
+- Controlling access to specific data
+    - Ex.: bucket policies in Amazon S3, permissions in RDS or DynamoDB.
+    - Encryption in transit (TLS) and at rest (KMS, SSE).
 
 - Data recovery
 
