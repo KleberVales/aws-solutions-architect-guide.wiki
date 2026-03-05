@@ -26,7 +26,9 @@
 
 # Determine appropriate data security controls
 
-- Data access and governance
+### Data access and governance
+
+**🔑 Data Access**
 
 - Data recovery
 
