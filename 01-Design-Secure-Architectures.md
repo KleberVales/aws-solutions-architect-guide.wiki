@@ -93,9 +93,37 @@ It is the ability to restore data and systems after events such as:
     - Lifecycle policies in S3 for archiving in Glacier.
     - Definition of secure data retention and disposal.
 
-
-
-
 ### Data retention and classification
+
+**📌 What is Data Retention?**
+
+Data Retention means defining how long data should be stored and in what format, considering:
+
+- Legal and regulatory requirements (e.g., LGPD, GDPR, HIPAA, PCI-DSS).
+- Business needs (e.g., maintaining logs for 1 year for auditing).
+- Storage costs (using cheaper tiers like S3 Glacier for older data).
+
+On AWS, this can be implemented with:
+
+- S3 Lifecycle Policies → automatically move data to cheaper storage classes or delete it after a certain period.
+- AWS Backup → define retention policies for RDS, EBS, and DynamoDB backups.
+- Amazon Glacier / Glacier Deep Archive → long-term archiving.
+
+**📌 What is Data Classification?**
+
+Data classification is the process of categorizing data according to its sensitivity and importance.
+
+Examples:
+
+- Public data → can be accessed without restriction.
+- Internal data → accessible only within the organization.
+- Confidential/sensitive data → requires encryption, strict access control, and monitoring.
+
+On AWS, this can be done with:
+
+- Amazon Macie → identifies and classifies sensitive data (e.g., PII, financial information).
+- IAM Policies → restricts access based on classification.
+- AWS Config + CloudTrail → monitors compliance and access.
+
 
 ### Encryption and appropriate key management
