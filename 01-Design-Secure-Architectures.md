@@ -43,6 +43,25 @@ In AWS, this involves:
     - Ex.: bucket policies in Amazon S3, permissions in RDS or DynamoDB.
     - Encryption in transit (TLS) and at rest (KMS, SSE).
 
+**📜 Data Governance**
+
+It is the set of processes, policies, and tools that ensure data is used correctly, securely, and in compliance with internal and external regulations.
+
+- Data Classification
+    - Identify sensitive data (PII, financial data, intellectual property).
+    - Apply differentiated controls according to the level of sensitivity.
+- Auditing and Monitoring
+    - Using AWS CloudTrail to log access and changes.
+    - AWS Config to verify policy compliance.
+    - Amazon GuardDuty to detect suspicious access.
+- Regulatory Compliance
+    - Meeting standards such as LGPD, GDPR, HIPAA, and PCI-DSS.
+    - Implementing policies for secure data retention and disposal.
+- Data lifecycle management
+    - Defining when and how data should be archived, migrated, or deleted.
+    - Example: lifecycle policies in S3 for moving data to Glacier.
+
+
 - Data recovery
 
 - Data retention and classification
