@@ -58,13 +58,13 @@ This topic discusses how to design systems that are highly scalable and decouple
 
 ## Serverless technologies and patterns (for example, AWS Fargate, AWS Lambda)
 
-### Storage types with associated characteristics (for example, object, file, block)
+## Storage types with associated characteristics (for example, object, file, block)
 
-### The orchestration of containers (for example, Amazon ECS, Amazon EKS)
+## The orchestration of containers (for example, Amazon ECS, Amazon EKS)
 
-### When to use read replicas
+## When to use read replicas
 
-### Workflow orchestration (for example, AWS Step Functions)
+## Workflow orchestration (for example, AWS Step Functions)
 
 # Design highly available and/or fault-tolerant architectures
 
