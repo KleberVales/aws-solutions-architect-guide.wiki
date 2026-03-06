@@ -280,7 +280,75 @@ Secure Application Access means implementing mechanisms that:
 
 ### Security services with appropriate use cases (for example, AWS Cognito, AWS GuardDuty, AWS Macie)
 
+This topic discusses how to correctly choose and apply AWS security services to workloads and applications, ensuring protection against threats, compliance, and secure access.
+
+**📌 Concept**
+
+AWS offers several security services, each with specific use cases. The architect needs to know when and how to apply them to protect workloads.
+
+**🛠️ Main Services and Use Cases**
+
+- AWS Cognito
+    - Function: Identity management and authentication of end users.
+    - Use cases:
+         - Secure login for web and mobile applications.
+         - Support for MFA (Multi-Factor Authentication).
+         - Integration with identity providers (Google, Facebook, AD).
+- Amazon GuardDuty
+    - Function: Machine learning-based threat detection.
+    - Use cases:
+         - Identify suspicious or malicious access attempts.
+         - Detect misuse of credentials.
+         - Monitor network traffic and logs for signs of attack.
+- Amazon Macie
+    - Function: Discovery and protection of sensitive data.
+    - Use cases:
+         - Identify Personally Identifiable Information (PII) in S3 buckets.
+         - Classify and protect confidential data.
+         - Meet compliance requirements (LGPD, GDPR, HIPAA).
+- Other complementary services
+    - AWS Shield → protection against DDoS attacks.
+    - AWS WAF → protection against SQL injection and XSS.
+    - AWS Secrets Manager → secure management of credentials and secrets.
+
 ### Threat vectors external to AWS (for example, DDoS, SQL injection)
+
+This topic discusses how to design secure workloads and applications taking into account external threats that are not the direct responsibility of AWS, but rather of the customer.
+
+**📌 Concept**
+
+Threat vectors external to AWS are attacks and vulnerabilities that originate outside of the AWS infrastructure, typically exploiting misconfigurations, insecure code, or improper exposure of resources.
+
+**🛠️ Key Examples**
+
+- DDoS (Distributed Denial of Service)
+    - Attacks that overwhelm applications with massive traffic.
+    - Mitigation on AWS:
+         - AWS Shield (DDoS protection).
+         - Elastic Load Balancing (ELB) to distribute traffic.
+         - Auto Scaling to absorb traffic spikes.
+- SQL Injection
+    - Attacks that exploit poorly validated input to manipulate databases.
+    - Mitigation on AWS:
+         - AWS WAF (Web Application Firewall) with rules to block SQL injection.
+         - Best development practices (input sanitization, use of ORM).
+- Cross-Site Scripting (XSS)
+    - Insertion of malicious scripts into web pages.
+    - Mitigation on AWS:
+        - Rules in AWS WAF.
+        - Validation and escaping of inputs in the application code.
+- Credential Theft / Brute Force
+    - Attempts to steal or brute-force credentials.
+    - Mitigation on AWS:
+        - AWS Cognito with MFA.
+        - IAM Identity Center for centralized authentication.
+        - Secrets Manager to protect credentials.
+
+**🔐 Relationship with security**
+
+- AWS Shared Responsibility Model → AWS protects the infrastructure, but the customer must protect applications against external vectors.
+- Defense in Depth → Use multiple layers of protection (WAF, Shield, IAM, monitoring).
+- Continuous monitoring → GuardDuty and CloudTrail to detect suspicious activity.
 
 # Determine appropriate data security controls
 
