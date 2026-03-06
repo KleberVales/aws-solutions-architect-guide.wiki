@@ -2,7 +2,7 @@
 
 This topic discusses how to design systems that are highly scalable and decoupled, ensuring that workloads can grow efficiently and resiliently without creating rigid dependencies between components.
 
-### API creation and management (for example, Amazon API Gateway, REST API)
+## API creation and management (for example, Amazon API Gateway, REST API)
 
 **What is API Creation and Management?**
 
