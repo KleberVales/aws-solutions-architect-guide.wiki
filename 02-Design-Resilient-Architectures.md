@@ -28,6 +28,18 @@ This topic discusses how to design systems that are highly scalable and decouple
 
 ### Caching strategies
 
+**What is Cache?**
+
+**Why use caching?**
+
+**Common types of cache**
+
+**Important cache patterns**
+
+**TTL (Time To Live)**
+
+**Examples of caching in AWS**
+
 ### Design principles for microservices (for example, stateless workloads compared with stateful workloads)
 
 ### Event-driven architectures
