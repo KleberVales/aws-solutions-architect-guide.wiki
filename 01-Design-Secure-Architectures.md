@@ -208,6 +208,43 @@ There are different types of endpoints that influence security, latency, and cos
 
 ### Control ports, protocols, and network traffic on AWS
 
+This topic discusses how to design secure workloads and applications by controlling which ports, protocols, and traffic flows can be used within a VPC (Virtual Private Cloud) and between AWS resources.
+
+**📌 Concept**
+
+- Ports → identify specific services (e.g., 443 for HTTPS, 22 for SSH).
+- Protocols → define how data is transmitted (e.g., TCP, UDP, ICMP).
+- Network Traffic → data flow between instances, services, and external networks.
+
+Controlling these elements is essential for security, performance, and compliance.
+
+**🛠️ AWS Tools for Traffic Control**
+
+- Security Groups
+    - Instance-level virtual firewalls.
+    - They control inbound and outbound traffic by port and protocol.
+    - Example: allowing only HTTPS (443) traffic from specific IPs.
+- Network ACLs (Access Control Lists)
+    - Subnet-level firewalls.
+    - Explicit allow/deny rules for traffic.
+    - Useful for additional security layers.
+- Route Tables
+    - Define where traffic is routed within the VPC.
+    - Control internet access via Internet Gateway or private networks via NAT Gateway.
+- VPC Endpoints
+    - Allow private access to AWS services without going through the internet.
+    - Reduce exposure and increase security.
+- Load Balancers (ALB, NLB)
+    - Control inbound traffic to applications.
+    - Can apply security rules and TLS to protect connections.
+
+**🔐 Relationship with security**
+
+- Minimize exposure → open only necessary ports (e.g., 443 for HTTPS).
+- Traffic segregation → separate public and private subnets.
+- Protection against attacks → block unused ports, apply WAF/Shield against DDoS.
+- Compliance → ensure that sensitive traffic does not leave the required region.
+
 ### Secure application access
 
 ### Security services with appropriate use cases (for example, AWS Cognito, AWS GuardDuty, AWS Macie)
