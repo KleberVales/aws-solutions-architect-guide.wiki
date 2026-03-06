@@ -42,6 +42,18 @@ This topic discusses how to design systems that are highly scalable and decouple
 
 ## Design principles for microservices (for example, stateless workloads compared with stateful workloads)
 
+**What are Microservices?**
+
+**Microservice Design Principles**
+
+**Stateless vs. Stateful Workloads**
+
+**How ​​to Solve Stateful Workload Problems**
+
+**Example of a Modern Architecture**
+
+**Why Stateless is Better for Scalability**
+
 ## Event-driven architectures
 
 ## Horizontal scaling and vertical scaling
