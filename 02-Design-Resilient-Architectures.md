@@ -4,32 +4,13 @@ This topic discusses how to design systems that are highly scalable and decouple
 
 ### API creation and management (for example, Amazon API Gateway, REST API)
 
-This topic discusses how to design scalable and decoupled architectures using APIs as the central point of communication between services, applications, and users.
+**O que é API Creation and Management**
 
-**📌 Concept**
+**O que é REST API**
 
-- API (Application Programming Interface) → an interface that allows different systems or components to communicate.
-- API Management → involves the creation, security, monitoring, and versioning of APIs.
-- Amazon API Gateway → a managed AWS service for creating, publishing, maintaining, and securing REST, HTTP, and WebSocket APIs.
+**Amazon API Gateway**
 
-**🛠️ AWS Best Practices**
-
-- API Creation
-    - Use API Gateway to expose microservices or serverless functions (Lambda).
-    - Support REST APIs and WebSocket APIs for synchronous and asynchronous communication.
-- API Security
-    - Authentication with IAM, Cognito, or Lambda Authorizers.
-    - Apply throttling and rate limiting to prevent abuse.
-    - Use a WAF (Web Application Firewall) to protect against SQL injection and XSS.
-- Scalability and Decoupling
-    - APIs allow services to be loosely coupled, communicating via well-defined calls.
-    - Integration with SQS/SNS/EventBridge for event-driven architectures.
-- Monitoring and Observability
-    - Use CloudWatch for API metrics and logs.
-    - Configure X-Ray for call tracking and performance analysis.
-- Versioning and Lifecycle
-    - Manage multiple API versions to support evolution without breaking existing clients.
-    - Use stages in API Gateway (dev, test, prod).
+**O que o API Gateway faz**
 
 ### AWS managed services with appropriate use cases (for example, AWS Transfer Family, Amazon SQS, AWS Secrets Manager)
 
