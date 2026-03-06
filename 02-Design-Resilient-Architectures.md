@@ -4,15 +4,27 @@ This topic discusses how to design systems that are highly scalable and decouple
 
 ### API creation and management (for example, Amazon API Gateway, REST API)
 
-**O que é API Creation and Management**
+**What is API Creation and Management?**
 
-**O que é REST API**
+**What is REST API?**
 
 **Amazon API Gateway**
 
-**O que o API Gateway faz**
+**What does API Gateway do?**
 
 ### AWS managed services with appropriate use cases (for example, AWS Transfer Family, Amazon SQS, AWS Secrets Manager)
+
+**What are AWS Managed Services?**
+
+**Example 1 — Amazon SQS**
+
+**Example 2 — AWS Secrets Manager**
+
+**Example 3 — AWS Transfer Family**
+
+**Why AWS Recommends Managed Services**
+
+**How does this help in decoupled architectures?**
 
 ### Caching strategies
 
