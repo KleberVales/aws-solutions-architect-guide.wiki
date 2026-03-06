@@ -12,7 +12,7 @@ This topic discusses how to design systems that are highly scalable and decouple
 
 **What does API Gateway do?**
 
-### AWS managed services with appropriate use cases (for example, AWS Transfer Family, Amazon SQS, AWS Secrets Manager)
+## AWS managed services with appropriate use cases (for example, AWS Transfer Family, Amazon SQS, AWS Secrets Manager)
 
 **What are AWS Managed Services?**
 
@@ -26,7 +26,7 @@ This topic discusses how to design systems that are highly scalable and decouple
 
 **How does this help in decoupled architectures?**
 
-### Caching strategies
+## Caching strategies
 
 **What is Cache?**
 
@@ -40,23 +40,23 @@ This topic discusses how to design systems that are highly scalable and decouple
 
 **Examples of caching in AWS**
 
-### Design principles for microservices (for example, stateless workloads compared with stateful workloads)
+## Design principles for microservices (for example, stateless workloads compared with stateful workloads)
 
-### Event-driven architectures
+## Event-driven architectures
 
-### Horizontal scaling and vertical scaling
+## Horizontal scaling and vertical scaling
 
-### How to appropriately use edge accelerators (for example, content delivery network [CDN])
+## How to appropriately use edge accelerators (for example, content delivery network [CDN])
 
-### How to migrate applications into containers
+## How to migrate applications into containers
 
-### Load balancing concepts (for example, Application Load Balancer [ALB])
+## Load balancing concepts (for example, Application Load Balancer [ALB])
 
-### Multi-tier architectures
+## Multi-tier architectures
 
-### Queuing and messaging concepts (for example, publish/subscribe)
+## Queuing and messaging concepts (for example, publish/subscribe)
 
-### Serverless technologies and patterns (for example, AWS Fargate, AWS Lambda)
+## Serverless technologies and patterns (for example, AWS Fargate, AWS Lambda)
 
 ### Storage types with associated characteristics (for example, object, file, block)
 
