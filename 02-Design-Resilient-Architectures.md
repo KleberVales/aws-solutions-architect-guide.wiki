@@ -97,6 +97,18 @@ These services are called edge services because they operate in edge locations, 
 
 ## How to migrate applications into containers
 
+**What are Containers?**
+
+**Why migrate applications to containers?**
+
+**Steps to migrate an application to containers:**
+
+**Container orchestration:**
+
+**Typical container architecture:**
+
+**Types of migration to containers:**
+
 ## Load balancing concepts (for example, Application Load Balancer [ALB])
 
 ## Multi-tier architectures
