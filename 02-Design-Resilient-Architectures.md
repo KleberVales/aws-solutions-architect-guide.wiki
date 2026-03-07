@@ -56,6 +56,18 @@ This topic discusses how to design systems that are highly scalable and decouple
 
 ## Event-driven architectures
 
+**What is Event-Driven Architecture?**
+
+**Main Components**
+
+**Example of Event-Driven Architecture**
+
+**Benefits of Event-Driven Architecture**
+
+**AWS Services Used in Event-Driven Architecture**
+
+**Event-Driven with Serverless**
+
 ## Horizontal scaling and vertical scaling
 
 ## How to appropriately use edge accelerators (for example, content delivery network [CDN])
