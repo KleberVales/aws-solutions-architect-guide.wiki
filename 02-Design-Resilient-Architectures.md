@@ -111,6 +111,22 @@ These services are called edge services because they operate in edge locations, 
 
 ## Load balancing concepts (for example, Application Load Balancer [ALB])
 
+**What is Load Balancing?**
+
+**Application Load Balancer (ALB)**
+
+**How ​​ALB Works**
+
+**Types of Load Balancers on AWS**
+
+**Intelligent Routing in ALB**
+
+**Integration with Auto Scaling**
+
+**Health Checks**
+
+**Typical Architecture on AWS**
+
 ## Multi-tier architectures
 
 ## Queuing and messaging concepts (for example, publish/subscribe)
