@@ -129,6 +129,12 @@ These services are called edge services because they operate in edge locations, 
 
 ## Multi-tier architectures
 
+**Presentation Tier (Frontend)**
+
+**Application Tier (Backend / Lógica)**
+
+**Data Tier (Database)**
+
 ## Queuing and messaging concepts (for example, publish/subscribe)
 
 ## Serverless technologies and patterns (for example, AWS Fargate, AWS Lambda)
