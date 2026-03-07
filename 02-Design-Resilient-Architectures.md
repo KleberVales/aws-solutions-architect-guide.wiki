@@ -70,7 +70,30 @@ This topic discusses how to design systems that are highly scalable and decouple
 
 ## Horizontal scaling and vertical scaling
 
+The topic Horizontal scaling and vertical scaling deals with how to increase a system's capacity to handle more load (users, requests, or data).
+
+There are two main ways to scale systems:
+
+- Vertical scaling (scale up)
+- Horizontal scaling (scale out)
+
+**Vertical Scaling (Scale Up)**
+
+**Horizontal Scaling (Scale Out)**
+
 ## How to appropriately use edge accelerators (for example, content delivery network [CDN])
+
+The topic "How to appropriately use edge accelerators (for example, content delivery network – CDN)" discusses using globally distributed services to accelerate content delivery and reduce latency for users.
+
+These services are called edge services because they operate in edge locations, which are closer to the users.
+
+**What are Edge Accelerators?**
+
+**What is a CDN?**
+
+**Types of content accelerated by CDN**
+
+**Benefits of using Edge Accelerators**
 
 ## How to migrate applications into containers
 
